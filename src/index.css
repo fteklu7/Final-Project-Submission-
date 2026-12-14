@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  background-color: #faf7f2;
+  color: #1f2937;
+}
+
+footer a {
+  text-decoration: underline;
+}
+
+/* taller carousel images on bigger screens (same idea as the case study) */
+@media (min-width: 640px) {
+  .carousel img {
+    height: 26rem;
+  }
+}

@@ -1,0 +1,81 @@
+/* Layout.css – styles just for the nav bar / hamburger menu (Tutorial 3) */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin: 0;
+}
+
+/* hamburger button is hidden on big screens */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #d1d5db;
+  font-size: 2rem;
+  padding: 4px 16px;
+  cursor: pointer;
+}
+
+.hamburger:hover {
+  color: white;
+}
+
+/* ---------- small screens ---------- */
+@media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-top {
+    width: 100%;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* menu items stack vertically and are hidden until the button is clicked */
+  nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav ul.isOpen {
+    display: flex;
+  }
+
+  nav a {
+    float: none;
+    text-align: left;
+    border-top: 1px solid #374151;
+  }
+
+  nav a.active {
+    border-bottom: none;
+    border-left: 4px solid #f2c14e;
+  }
+}
